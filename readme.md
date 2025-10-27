@@ -6,7 +6,7 @@ Proyek ini menerapkan deteksi objek berbasis YOLO untuk monitoring ternak (sapi/
 Fitur utama
 - Deteksi dan klasifikasi hewan di lahan/peternakan
 - Inferensi real-time pada kamera (CCTV IP)
-- Integrasi MQTT/HTTP untuk pengiriman data ke server/Cloud
+- Integrasi MQTT/HTTP dan ONVIF untuk pengiriman data ke server/Cloud
 - Pipeline pelatihan mudah untuk dataset kustom
 
 
