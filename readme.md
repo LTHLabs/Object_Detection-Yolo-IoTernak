@@ -3,12 +3,39 @@
 Ringkasan singkat  
 Proyek ini menerapkan deteksi objek berbasis YOLO untuk monitoring ternak (sapi/ayam/dll) dan integrasi dengan perangkat IoT untuk notifikasi dan pengambilan data real-time.
 
+## Preview Deteksi
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/7a56c0d5-cb78-4c82-9ba0-201fa6977b70" width="45%" />
+  <img src="https://github.com/user-attachments/assets/89084f3e-bd06-401b-a0bd-fcba24137970" width="45%" />
+</p>
+
+## Demo Project
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/89a5c962-7330-47af-b8c1-95fc51ce44e3" width="300"/>
+</p>
+
+
+## Demo Video
+
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/0f7e1034-4c35-42db-aee9-09e39431fc12">
+    Klik untuk menonton demo video
+  </a>
+</p>
+
+
+## Integrasi (Arduino IDE)
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/c4fb684a-6f8e-49cf-acb6-1ddf52bbfbe3" width="600"/>
+</p>
+
 Fitur utama
 - Deteksi dan klasifikasi hewan di lahan/peternakan
 - Inferensi real-time pada kamera (CCTV IP)
 - Integrasi MQTT/HTTP dan ONVIF untuk pengiriman data ke server/Cloud
 - Pipeline pelatihan mudah untuk dataset kustom
-
 
 Persyaratan
 - Python 3.8+
@@ -44,7 +71,11 @@ Deploy ke perangkat IoT
   - Konversi model ke format yang efisien (TorchScript/ONNX/ TensorRT tergantung hardware)
   - Jalankan skrip inferensi ringan di device
   - Kirim hasil via MQTT/HTTP ke server atau dashboard
-- Sertakan optimasi: quantization, resize input, batching minimal
+  - Sertakan optimasi: quantization, resize input, batching minimal
+
+## Indikator sensor
+<img width="593" height="275" alt="{1F3E88F3-9100-4B08-8317-21A347358CD8}" src="https://github.com/user-attachments/assets/30737d96-a9cc-4e4d-b1cb-a0a6a2e8957f" />
+
 
 Evaluasi
 - Gunakan metrik: mAP, precision, recall
